@@ -182,6 +182,72 @@ The application includes automatic database migrations, persistent PostgreSQL st
 
 ---
 
+### 8. Kubernetes Todo Application
+
+**Technologies:** Kubernetes, Docker, Node.js, YAML
+
+A containerized Todo application deployed on Kubernetes, featuring Deployments, Services, Ingress, ConfigMaps, Secrets, persistent storage, and Horizontal Pod Autoscaling.
+
+**Demonstrates:**
+- Kubernetes workload management
+- Services and Ingress
+- ConfigMaps and Secrets
+- Persistent storage
+- Horizontal Pod Autoscaling
+- Containerized application deployment
+
+[View Project](https://github.com/Kolawole-Olaribigbe/devops-portfolio/tree/main/kubernetes-todo-app)
+
+### 9. Monitoring & Observability on Amazon EKS
+
+**Technologies:** AWS, Amazon EKS, Kubernetes, Helm, Prometheus, Grafana, Alertmanager
+
+A Kubernetes monitoring and observability environment provisioned on Amazon EKS using Helm, with Prometheus, Grafana, and Alertmanager for monitoring and alerting.
+
+**Demonstrates:**
+- Amazon EKS
+- Kubernetes administration
+- Helm deployments
+- Prometheus monitoring
+- Grafana dashboards
+- Alertmanager configuration
+- Slack alert integration
+
+[View Project](https://github.com/Kolawole-Olaribigbe/devops-portfolio/tree/main/monitoring-observability)
+
+### 10. Zero-Touch Multi-Application Deployment
+
+**Technologies:** AWS EC2, GitLab CI/CD, GitLab Runner, Docker, Docker Compose, Nginx
+
+An automated multi-application deployment workflow using GitLab CI/CD and a dedicated GitLab Runner to validate configurations, build and publish container images, deploy applications, and perform smoke tests.
+
+**Demonstrates:**
+- CI/CD pipeline automation
+- GitLab Runner configuration
+- Docker image building and publishing
+- Automated deployment
+- Nginx reverse proxy
+- Deployment validation and smoke testing
+
+[View Project](https://github.com/Kolawole-Olaribigbe/devops-portfolio/tree/main/zero-touch-deployment)
+
+### 11. Consolidated Multi-Application Deployment on AWS EC2
+
+**Technologies:** AWS EC2, Ubuntu, Docker, Docker Compose, Nginx, Rust, PHP, Python, PostgreSQL, MySQL, SQLite
+
+A multi-application deployment on AWS EC2 using Docker Compose and Nginx to expose multiple Todo APIs through a single entry point, with separate databases and persistent storage.
+
+**Demonstrates:**
+- AWS EC2 administration
+- Multi-container architecture
+- Nginx reverse proxy configuration
+- Docker networking
+- Database integration
+- Persistent storage
+- Health checks and service recovery
+
+[View Project](https://github.com/Kolawole-Olaribigbe/devops-portfolio/tree/main/consolidated-ec2)
+
 ## 📈 DevOps Learning Journey
 
 My projects are designed to build progressively toward cloud infrastructure and DevOps engineering.
