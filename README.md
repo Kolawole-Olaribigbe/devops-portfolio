@@ -296,21 +296,19 @@ I'm continuing to strengthen my practical skills in:
 
 My focus is on developing the skills needed to design, deploy, automate, troubleshoot, and maintain reliable cloud infrastructure.
 
-## 🔭 What's Next
+### 🔭 What's Next
 
-Upcoming projects will focus increasingly on real-world cloud infrastructure and automation, including:
+I'm continuing to build on my existing projects and develop deeper expertise in:
 
-* Terraform infrastructure projects
-* AWS infrastructure
-* Azure infrastructure
-* GCP infrastructure
-* CI/CD pipelines
-* Cloud networking
-* Prometheus and Grafana monitoring
-* Infrastructure security
-* High-availability architectures
-* Backup and disaster recovery
-* Production-style deployment workflows
+- Advanced Kubernetes administration and cluster operations
+- Google Cloud Platform (GCP)
+- Advanced Terraform and infrastructure automation
+- Cloud security and IAM best practices
+- Advanced CI/CD workflows
+- Production-grade monitoring and observability
+- Scalable and highly available cloud architectures
+
+My goal is to keep progressing from hands-on deployments toward designing, automating, and operating reliable production-style cloud infrastructure.
 
 ---
 
