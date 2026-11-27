@@ -281,26 +281,20 @@ Production-Ready Cloud Infrastructure
 The goal is not simply to learn individual tools, but to understand how they work together to build, deploy, automate, monitor, and operate reliable systems.
 
 ---
+### 🎯 Current Focus
 
-## 🎯 Current Focus
+I'm continuing to strengthen my practical skills in:
 
-I'm currently expanding my skills in:
+- Kubernetes administration and cluster management
+- Cloud infrastructure across AWS, Microsoft Azure, and GCP
+- Terraform and Infrastructure as Code
+- CI/CD pipeline design and automation
+- Container orchestration and deployment
+- Cloud networking and infrastructure security
+- Monitoring, observability, and troubleshooting
+- High availability, backup, and disaster recovery
 
-* DevOps engineering
-* Cloud infrastructure
-* AWS
-* Microsoft Azure
-* Google Cloud Platform (GCP)
-* Infrastructure as Code
-* CI/CD automation
-* Containerized workloads
-* Cloud networking
-* Monitoring and observability
-* High availability
-* Backup and disaster recovery
-* Infrastructure security
-
----
+My focus is on developing the skills needed to design, deploy, automate, troubleshoot, and maintain reliable cloud infrastructure.
 
 ## 🔭 What's Next
 
