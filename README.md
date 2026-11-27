@@ -312,7 +312,7 @@ My goal is to keep progressing from hands-on deployments toward designing, autom
 
 ---
 
-## 📂 Repository Structure
+### 📂 Repository Structure
 
 ```text
 devops-portfolio/
@@ -323,12 +323,14 @@ devops-portfolio/
 ├── nginx-log-analyser/
 ├── php-mysql-todo-api/
 ├── todo-api/
-└── rust-postgres-todo-api/
+├── rust-postgres-todo-api/
+├── consolidated-ec2/
+├── zero-touch-deployment/
+├── kubernetes-todo-app/
+└── monitoring-observability/
 ```
 
-Each project contains its own README with architecture details, setup instructions, implementation notes, and testing information.
-
----
+Each project contains its own README with relevant technical documentation, implementation details, configuration, and testing information.
 
 ## 💡 My Approach
 
