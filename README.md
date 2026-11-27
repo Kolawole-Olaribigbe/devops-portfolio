@@ -340,10 +340,10 @@ Instead of focusing only on certifications or theoretical knowledge, I use proje
 
 ---
 
-## 📫 Connect With Me
+### 📫 Connect With Me
 
-* **GitHub:** [Kolawole-Olaribigbe](https://github.com/Kolawole-Olaribigbe)
-* **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/)
+- **GitHub:** [Kolawole-Olaribigbe](https://github.com/Kolawole-Olaribigbe)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kolawole-olaribigbe-8493392b5/)
 
 ---
 
